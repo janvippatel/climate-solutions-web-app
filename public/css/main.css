@@ -1,0 +1,271 @@
+/* General Styling */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  width: 100vw;
+}
+
+.active {
+  color: #ff0000; /* Change text color to red */
+  font-weight: bold; /* Make the text bold */
+}
+
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1600px; /* Or whatever width you prefer */
+  }
+}
+.navbar {
+  display: flex;
+  background-color: #1a202c; /* Dark blue background */
+  padding: 15px;
+  justify-content: space-between; /* Align items with space in between */
+}
+
+.navbar-center {
+  display: flex; /* Keep it flexible */
+  justify-content: flex-end; /* Align all content to the right */
+
+  flex-grow: 1;
+  margin-left:0%; /* Pushes the menu to the right */
+}
+
+.navbar-end {
+  display: flex; /* Ensure it's a flex container */
+  align-items: center; /* Center items vertically */
+}
+
+
+
+
+
+.navbar a {
+  color: white;
+  font-size: 18px;
+  margin-right: 20px;
+  
+}
+
+.navbar ul {
+  display: flex; /* Makes the menu items appear side by side */
+  align-items: center; /* Aligns the items vertically in the center */
+  margin-left: auto; 
+}
+
+.navbar .menu a:hover {
+  background-color: #2d3748;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+
+/* Dropdown Styles */
+.sector-dropdown {
+  position: relative; /* Needed for positioning the dropdown */
+  left: 0%;  /* Aligns the dropdown to the left of the container */
+  /* right: auto;   */
+  min-width: 200px;
+
+  
+  
+
+  display: inline-block;
+  margin-left: auto; /* Ensure it moves to the right of the parent container */
+  margin-right:0%;
+
+}
+
+.sector-summary {
+  color: white; /* Change the color of the dropdown summary */
+  cursor: pointer; /* Change cursor to pointer */
+
+  
+  
+}
+
+/* Dropdown content styles */
+.dropdown-content {
+  display: none; /* Hide the dropdown by default */
+  position: absolute; /* Positioning dropdown items */
+  background-color:black; /* Light gray background */
+  border-radius: 5px; /* Rounded corners */
+  z-index: 10; /* Ensure it appears above other elements */
+  margin-top: 5px; /* Space between summary and dropdown */
+  right:20%; 
+  /*sector dropdown content movesss yaha seeee*/
+}
+
+.sector-dropdown[open] .dropdown-content {
+  display: block; /* Show dropdown on open */
+  
+}
+
+/* Dropdown item styles */
+.dropdown-item {
+  
+  padding: 10px; /* Add some padding */
+  display: block; /* Makes items stack vertically */
+}
+
+.dropdown-item:hover {
+  background-color: #e2e6ea; /* Change background on hover */
+}
+
+/* Hero Section */
+.hero {
+  background-color: f8f9fa8;
+  color: black;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color:black;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color:black;
+}
+
+.hero a.btn-primary {
+  background-color: #38a169;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.hero a.btn-primary:hover {
+  background-color: #2f855a;
+}
+
+
+/*grid*/
+/* Styles for the responsive grid */
+.grid {
+  display: grid; /* Use CSS Grid */
+  grid-template-columns: 1fr 1fr; /* Create two equal columns */
+  margin-bottom: 40px;
+  gap: 20px; /* Space between the columns */
+}
+
+@media (max-width: 768px) {
+  .grid {
+      grid-template-columns: 1fr; /* Stack columns on smaller screens */
+  }
+}
+
+/* Optional: style for images */
+img {
+  max-width: 100%; /* Make images responsive */
+  height: auto; /* Maintain aspect ratio */
+  border-radius: 0.5rem; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+}
+
+
+/* Project Cards Grid */
+.grid {
+  display: grid;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.md\:grid-cols-3 {
+  grid-template-columns: repeat(1, 1fr); /* Mobile first */
+
+  /* Apply this layout on medium screens and up */
+  @media (min-width: 768px) {
+      grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background-color: #1a202c;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-title {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.card-body p {
+  color: #cbd5e0; /* Light gray for text */
+}
+
+.card-actions {
+  text-align: right;
+}
+
+.card a.btn-primary {
+  background-color: #38a169;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.card a.btn-primary:hover {
+  background-color: #2f855a;
+}
+
+
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .navbar .menu {
+      display: none;
+  }
+
+  .navbar .menu-horizontal {
+      display: block;
+      text-align: center;
+  }
+
+  .hero {
+      padding: 30px 10px;
+  }
+
+  .hero h1 {
+      font-size: 2.5rem;
+  }
+
+  .hero p {
+      font-size: 1rem;
+  }
+
+  p{
+    color:black;
+  }
+}
